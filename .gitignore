@@ -1,0 +1,41 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Dependencies and environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build, cache, and temporary output
+dist/
+build/
+.cache/
+.tmp/
+tmp/
+*.tmp
+*.log
+coverage/
+
+# Local experiment output
+runs/
+artifacts/
+quarantine/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Do not ignore tracked, sanitized receipts
+!RECEIPTS/
+!RECEIPTS/**
