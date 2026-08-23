@@ -1,6 +1,6 @@
 # Next-Agent Prompt
 
-Review the clean-room bootstrap for `hummbl-dev/edge-agent-bench` on branch `bootstrap/clean-room-foundation` against issue #2.
+Review the clean-room bootstrap for `hummbl-io/edge-agent-bench` on branch `bootstrap/clean-room-foundation` against issue #2.
 
 Read `docs/REVIEW_FOCUS.md` and all files listed in `README.md`. Verify ownership, clean-room, exclusion, source, security, issue-order, agent-authority, and receipt rules. Search for contradictions, accidental protected implementation detail, secrets, premature technical work, and unsupported legal or commercial claims.
 

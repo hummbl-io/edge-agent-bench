@@ -26,8 +26,8 @@ Minimum fields:
 | SRC-004 | `https://www.kernel.org/` | Linux kernel documentation and release identity | Public first-party documentation |
 | SRC-005 | `https://www.armbian.com/` | Community operating-system images and board-support status | Public project documentation; support level must be time-bounded |
 | SRC-006 | `https://www.raspberrypi.com/documentation/` | Reference-platform hardware and software documentation | Public vendor documentation |
-| SRC-007 | `https://github.com/hummbl-dev/research-source-packets/issues/13` | Public Pi adoption evidence coordination | HUMMBL public research issue; not proof of implementation by itself |
-| SRC-008 | `https://github.com/hummbl-dev/research-source-packets/issues/16` | Public ARM64 compatibility/adverse-evidence plan | HUMMBL public research issue; findings require reproduction |
+| SRC-007 | `https://github.com/hummbl-io/research-source-packets/issues/13` | Public Pi adoption evidence coordination | HUMMBL public research issue; not proof of implementation by itself |
+| SRC-008 | `https://github.com/hummbl-io/research-source-packets/issues/16` | Public ARM64 compatibility/adverse-evidence plan | HUMMBL public research issue; findings require reproduction |
 
 ## Rules for adding sources
 

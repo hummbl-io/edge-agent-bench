@@ -2,7 +2,7 @@
 
 ## Founding record
 
-`hummbl-dev/edge-agent-bench` was created as a new private repository and verified empty on 2026-07-10 before bootstrap. It was not forked from PeptideCheck or another product repository, and no repository history was imported.
+`hummbl-io/edge-agent-bench` was created as a new private repository and verified empty on 2026-07-10 before bootstrap. It was not forked from PeptideCheck or another product repository, and no repository history was imported.
 
 ## Allowed inputs
 

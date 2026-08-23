@@ -6,7 +6,7 @@ Build a clean-room, vendor-neutral evidence system for deciding which bounded ag
 
 ## Current repository state
 
-- Repository: `hummbl-dev/edge-agent-bench`
+- Repository: `hummbl-io/edge-agent-bench`
 - Visibility: private
 - Default branch: `main`
 - Parent program: issue #1
@@ -135,7 +135,7 @@ Technical execution becomes eligible only after:
 
 Public evidence coordination may cite:
 
-- `hummbl-dev/research-source-packets#13`
-- `hummbl-dev/research-source-packets#16`
+- `hummbl-io/research-source-packets#13`
+- `hummbl-io/research-source-packets#16`
 
 Do not import private PeptideCheck context. PeptideCheck is mentioned only to define the exclusion boundary.

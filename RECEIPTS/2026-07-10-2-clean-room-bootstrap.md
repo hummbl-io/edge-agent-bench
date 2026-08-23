@@ -1,9 +1,9 @@
 # Clean-Room Bootstrap Receipt
 
 - Date/time: 2026-07-10
-- Operator: Reuben Bowlby / `hummbl-dev`
+- Operator: Reuben Bowlby / `hummbl-io`
 - Issue: #2
-- Repository: `hummbl-dev/edge-agent-bench`
+- Repository: `hummbl-io/edge-agent-bench`
 - Branch: `bootstrap/clean-room-foundation`
 - Initial commit: `b56ea2f599814968e0cd607b230e195d3cbff90c`
 - Environment/host: GitHub connector operations from ChatGPT
@@ -23,8 +23,8 @@ Before initial content was committed, the GitHub connector confirmed:
 ## Sources
 
 - Edge Agent Bench issues #1–#5
-- Public Pi evidence coordination: `hummbl-dev/research-source-packets#13`
-- Public ARM64 compatibility/adverse-evidence coordination: `hummbl-dev/research-source-packets#16`
+- Public Pi evidence coordination: `hummbl-io/research-source-packets#13`
+- Public ARM64 compatibility/adverse-evidence coordination: `hummbl-io/research-source-packets#16`
 - Public first-party sources listed in `PUBLIC_SOURCES.md`
 
 ## Files added or prepared
